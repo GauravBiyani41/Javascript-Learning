@@ -1,0 +1,12 @@
+let x=10;
+let y=100;
+console.log(x+y);
+console.log("Type of x is "+typeof x);
+let name="John";
+console.log("Type of name is "+typeof name);
+let isStudent=true;
+console.log("Type of isStudent is "+typeof isStudent);
+let z=10.5323;
+console.log("Type of z is "+typeof z);
+let a=null;
+console.log("Type of a is "+typeof a);

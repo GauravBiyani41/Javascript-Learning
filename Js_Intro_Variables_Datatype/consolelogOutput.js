@@ -1,0 +1,20 @@
+console.log("Hello World");
+console.log("This is my first programme in Javascript"+ "and I am learning it ",1500);
+console.log("Order status of the product is:", "processed");
+console.log("Is the order is been completed or not?",true);
+
+console.log(100+100);
+console.log(2*50);
+console.log(100/2);
+console.log(100-50);
+console.log(10%3);
+console.log("console log operations done with numbers as string and numbers");
+console.log(10+10+"3");
+console.log("3"+10+10);
+console.log(10+"3"+10);
+console.log("3"+(10+10));
+console.log("10"+"10"+"3");
+console.log("10"-5);
+console.log("10"*5);
+console.log("10"/2);
+console.log("10"%3);
