@@ -28,7 +28,8 @@ console.log("Array4 is ",array4);
 const array5 = Array.of(10);
 console.log("Array5 is ",array5);
 console.log("Array5 length is",array5.length);
-
+const array6=Array(10,20);
+console.log(array6);
 /*const array6 = new Array[(2,3,4)];//it will throw the type error 
 console.log("Array 6 is ",array6);
 console.log("Length of the array6 is ",array6.length);*/

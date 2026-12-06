@@ -74,5 +74,7 @@ console.log("Min number is ",Math.min(10,20,30,40,50,60));
 console.log("Max numbers using the spread operator ",Math.max(...numbers));
 //spread operator on string 
 let str = "Test"
+console.log(str.length);
 console.log([...str]);
 console.log("length using spread operator is ",[...str].length);
+console.log([str].length)
