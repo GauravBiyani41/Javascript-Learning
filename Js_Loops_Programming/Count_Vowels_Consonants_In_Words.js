@@ -5,12 +5,8 @@ let countA=0,countE=0,countI=0,countO=0,countU=0,consonanat=0;
 
 for(let i=0;i<array.length;i++)
 {
-    let ch=array[i].toString();
+    let ch=array[i];
     if(ch==='A'||ch==='a')
-    {
-        countA++;
-    }
-   else if(ch==='A'||ch==='a')
     {
         countA++;
     }
