@@ -140,3 +140,63 @@ console.log(array1);
 let set1 = new Set([40,80,120,160,200]);
 let array2 = Array.from(set1);
 console.log(array2);
+
+//Example 1 — Remove duplicate numbers from an Array
+
+let array3 = [10,20,30,40,50,10,20,30,40,50,60,70,10,20];
+
+let uniqueNumbers = [...new Set(array3)];
+
+console.log(uniqueNumbers);
+console.log("min numbers is",Math.min(...uniqueNumbers));
+console.log("Max number is ",Math.max(...uniqueNumbers));
+
+let string = "Programming"
+
+let uniquecharacters =[...new Set(string)];
+console.log(uniquecharacters);
+console.log(uniquecharacters.join(""));
+
+//8 Important tricky questions 
+
+let numbers11 = [10,"10",20,"20",30,"30"];
+let set11 = new Set(numbers11);
+
+console.log(set11);
+console.log(numbers11.length);
+console.log(set11.size);
+
+//Scenario 2 — NaN, undefined and null
+let set12 = new Set([
+    NaN, NaN,
+    undefined, undefined,
+    null, null
+]);
+console.log(set12);
+console.log(set12.size);
+
+//Scenario 3 --> Set with Objects
+
+let set13 = new Set([
+    {name  : "Gaurav"},
+    {name  : "Saurav"}
+]);
+
+console.log(set13);
+console.log(set13.size);
+
+let employee = {name : "Gaurav"};
+
+let set14 = new Set([
+    employee,
+    employee,
+    employee
+])
+
+console.log(set14);
+console.log(set14.size);
+
+//how set converts into array
+//The Spread Syntax expands the individual values of an iterable collection, 
+// such as an Array, String or Set. When we use it inside square brackets [], 
+// those expanded values become elements of a new Array.
