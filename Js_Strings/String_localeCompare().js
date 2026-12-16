@@ -1,6 +1,6 @@
-// //String localeCompare()
-// //The localeCompare() method compares two strings and tells us which string should
-// //  come first according to language-sensitive sorting rules.
+// String localeCompare()
+// The localeCompare() method compares two strings and tells us which string should
+//come first according to language-sensitive sorting rules.
 
 // //syntax
 // //string1.localeCompare(string2);

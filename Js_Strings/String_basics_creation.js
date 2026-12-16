@@ -40,7 +40,6 @@ const b = String("text");
 //// constructor call (creates a String object)
 const c = new String("user");
 //What is a constructor?
-
 //A constructor is a special function used with the new keyword to create (construct) 
 // a new object and set it up.
 

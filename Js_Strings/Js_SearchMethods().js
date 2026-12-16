@@ -30,9 +30,6 @@ const str1 = "Java Python Java Selenium Java";
 
 console.log("index of the Java",str1.indexOf("Java",15));
 //Interview Mistake 
-
-
-
 //lastIndexOf
 //The lastIndexOf() method returns the starting index of the last occurrence of 
 // a specified substring.

@@ -45,8 +45,6 @@ console.log(url.split("/"));//that the consecutive slashes in the URL produce an
 const browsers = "chrome,,edge,,,safari";
 console.log(browsers.split(','));
 
-
-
 //Yes, spaces that sit next to each other produce empty strings in the array. The 
 // count is one less than the number of spaces in the row: 3 spaces give 2 empty 
 // strings, and 2 spaces give 1 empty string.

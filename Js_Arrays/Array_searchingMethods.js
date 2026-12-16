@@ -13,7 +13,7 @@ console.log(b.indexOf(7,2));
 
 //lastIndexOf
 
-console.log(b.lastIndexOf(6));
+console.log("Last Index of ",b.lastIndexOf(6));
 
 //find and findIndexOf
 

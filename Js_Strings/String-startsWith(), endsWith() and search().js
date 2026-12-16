@@ -1,10 +1,10 @@
 //StartsWith
 //The startsWith() method checks whether a string begins with a specified substring.
 //string.startsWith(searchValue, position);
-// console.log(null==undefined)
-// console.log(null==NaN)
-// console.log(NaN==undefined)
-// console.log(null===undefined)
+console.log(null==undefined)
+console.log(null==NaN)
+console.log(NaN==undefined)
+console.log(null===undefined)
 
 const text = "JavaScript Automation";
 
