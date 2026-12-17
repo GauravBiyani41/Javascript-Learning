@@ -22,8 +22,8 @@ async function getPromise()
 
 getPromise();
 
-//Previously, we used .then() to retrieve the Promise result. Now we can directly 
-// retrieve it using await.
+//Previously, we used .then() to retrieve the Promise result. 
+// Now we can directly retrieve it using await.
 
 function getData()
 {

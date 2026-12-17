@@ -1,22 +1,22 @@
 "use strict"
-// // //"In JavaScript, this is a keyword that refers to the object that is calling 
-// // the function. Its value is not decided by where the function is written, but by 
-// // how it is called.
+//"In JavaScript, this is a keyword that refers to the object that is calling 
+//the function. Its value is not decided by where the function is written, but by 
+//how it is called.
 
-// //The this keyword in JavaScript refers to a value associated with the current 
+// The this keyword in JavaScript refers to a value associated with the current 
 // execution context. In regular functions, its value depends on how the function
-//  is invoked.
+// is invoked.
 // For example, when we call a regular method using an object, this generally refers to
-//  that object. In a constructor invoked using the new keyword, it refers to the newly
-//  created instance.
+// that object. In a constructor invoked using the new keyword, it refers to the newly
+// created instance.
 // However, arrow functions do not have their own this binding. They inherit it from 
 // their surrounding lexical context.
 
-// // In an object method, this refers to that object, the one before the dot.
-// // In a normal function call, this refers to the global object (window in the browser),
-// //  or undefined in strict mode.
-// // In a constructor or class, this refers to the new object being created.
-// // Arrow functions don't have their own this. They take it from the surrounding scope."
+// In an object method, this refers to that object, the one before the dot.
+//In a normal function call, this refers to the global object (window in the browser),
+//or undefined in strict mode.
+//In a constructor or class, this refers to the new object being created.
+//Arrow functions don't have their own this. They take it from the surrounding scope."
 
 
 const employee1 = {

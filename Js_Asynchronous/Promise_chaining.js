@@ -1,4 +1,10 @@
 //promise chaining :==>
+//What is Promise Chaining?
+//Promise chaining is a technique used to execute multiple dependent asynchronous 
+// operations sequentially by connecting multiple .then() methods.
+
+//Each .then() returns a new Promise, allowing its result to be passed to the next
+//  .then().
 //Every call to .then() returns a new Promise, which allows another .then() to
 //  be attached.
 let promise = new Promise((resolve,reject) =>

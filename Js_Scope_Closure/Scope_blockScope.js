@@ -70,7 +70,7 @@ for (let i = 0; i < 3; i++) {
 
 console.log("Outside loop:", i);
 
-// //Why do we generally prefer let in loops?
+// Why do we generally prefer let in loops?
 // It prevents unnecessary accessibility of the loop counter outside the loop and 
 // reduces the possibility of accidental variable modifications.
 

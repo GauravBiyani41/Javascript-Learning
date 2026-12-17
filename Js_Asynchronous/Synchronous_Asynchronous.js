@@ -20,8 +20,8 @@ login();
 searchProduct();
 addToCart();
 
-// Asynschronous Javascript
-// meaning
+//Asynschronous Javascript
+//meaning
 //Asynchronous JavaScript allows certain operations to be initiated without 
 //blocking the execution of subsequent synchronous statements.
 //When the asynchronous operation becomes ready, JavaScript processes its callback or
@@ -31,8 +31,8 @@ addToCart();
 //Is JavaScript single-threaded or multithreaded?
 // Important interview question.
 
-// JavaScript generally executes code on a single thread within an execution agent,
-//  meaning that one JavaScript call stack executes one operation at a time.
+//JavaScript generally executes code on a single thread within an execution agent,
+//meaning that one JavaScript call stack executes one operation at a time.
 
 // However, JavaScript runtimes such as browsers and Node.js provide additional
 // capabilities for handling timers, network requests and other asynchronous 

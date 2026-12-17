@@ -9,7 +9,7 @@ function value()
 }
 
 value();
-//console.log("outside function ,value of a is",a);
+console.log("outside function ,value of a is",a);
 
 
 function display() {

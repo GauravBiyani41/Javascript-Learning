@@ -10,11 +10,11 @@
 //without terminating the programme unexpectedly
 
 // Property	          Purpose
-//  error.name	      Type of error
-//  error.message	  Description of the error
-//  error.stack	      Stack trace showing where the error occurred
-//  error	          Complete caught value
-// //for ex:==>
+// error.name	      Type of error
+// error.message	  Description of the error
+// error.stack	      Stack trace showing where the error occurred
+// error	          Complete caught value
+//for ex:==>
 
 console.log("programme started");
 const employee = undefined;

@@ -1,24 +1,24 @@
-// //Scope determines where a variable or function can be accessed within a program.
+//Scope determines where a variable or function can be accessed within a program.
 
-// //In simple words, when we declare a variable, its scope decides which parts of our 
-// // program are allowed to access that variable.
+//In simple words, when we declare a variable, its scope decides which parts of our 
+//program are allowed to access that variable.
 
-// //three main types of scope.
-// //Global scope
-// //Function scope
-// //block scope
+//three main types of scope.
+//Global scope
+//Function scope
+//block scope
 
-// Scope	                Meaning
-// Global Scope ----->      Accessible throughout the relevant global environment
-// Function Scope---->	    Accessible within the function in which it is declared
-// Block Scope	--->       Accessible within the enclosing block in which it is declared
+// Scope	             Meaning
+// Global Scope ----->   Accessible throughout the relevant global environment
+// Function Scope---->	 Accessible within the function in which it is declared
+// Block Scope	--->    Accessible within the enclosing block in which it is declared
 
 
 //Global scope
 //A variable declared in the global scope can be accessed by code within that scope 
 //and its nested functions and blocks.
 //A global variable can be accessed from anywhere in the program: in the global 
-// code itself, inside any function, and inside any block
+//code itself, inside any function, and inside any block
 
 
 const browser = "Chrome";//globally declared

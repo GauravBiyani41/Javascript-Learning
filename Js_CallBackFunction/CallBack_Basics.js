@@ -135,18 +135,15 @@ execution(()=>
 // Anonymous Function	When the function is required for a specific operation
 // Arrow Function	When you need concise callback syntax
 
-
-
 //Callback Function vs Higher-Order Function
 //A Higher-Order Function is a function that accepts another function as an argument,
 // returns a function, or both.
-
 
 //higher order function are like map , filter , reduce, forEach , some , every 
 
 const numbers= [10,20,30,40,50];
 const result5 = numbers.map((n) => n*2);
-console.log("result is" , result5);
+console.log("result is" , result5,"original array is",numbers);
 //or like 
 function double(numbers)
 {
