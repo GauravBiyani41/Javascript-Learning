@@ -6,7 +6,7 @@ let revStr=[];
 
 for(let i=0;i<array.length;i++)
 {
-    let revString=array[i].toString();
+    let revString=array[i]
     let revWord="";
     if(i%2==1)
     {

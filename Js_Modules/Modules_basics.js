@@ -1,6 +1,6 @@
-// //Modules:==>
-// // Meaning
-// //A module is a reusable unit of JavaScript code containing variables, 
+// Modules:==>
+// Meaning
+// A module is a reusable unit of JavaScript code containing variables, 
 // functions, classes or objects that can be shared across different files.
 // - export — Makes functionality available to other modules.
 // - import — Accesses functionality from another module.

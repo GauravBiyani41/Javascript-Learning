@@ -2,7 +2,8 @@
 //Meaning
 
 //What is Inheritance?
-// Inheritance is an OOP concept that allows one class to inherit properties and methods from another class.
+// Inheritance is an OOP concept that allows one class to inherit properties and
+// methods from another class.
 
 // It helps us reuse existing functionality instead of repeatedly implementing the 
 // same code.

@@ -1,4 +1,4 @@
-let fruit="My name is Gaurav";
+let fruit="My name is Gaurav Biyani";
 let string = fruit.toLowerCase();
 
 let array=string.split("");
